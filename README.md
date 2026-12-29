@@ -1,3 +1,3 @@
 # capy-smoke-test
 
-Placeholder commit so worktrees can be created.
+Smoke test of Capy dock running on a Contabo VPS — run it with `./smoke.sh`.
